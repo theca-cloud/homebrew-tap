@@ -1,9 +1,9 @@
 cask "theca" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.5.0"
-  sha256 arm:   "543103d332d83dffb0fb66a9adefb54c9f0b5dba48bb6d401d9b511f5d7afdf4",
-         intel: "de160787a6188f8a8204266516b58b61ae1be39e06b145f62fa5633c50e5e89f"
+  version "1.6.1"
+  sha256 arm:   "776ba2474cda4f8aa09854678f1edd73d0e8292b28ce3be71b1f6ed29656574c",
+         intel: "8e5df2e17295fc46a2dba84a14883443f3d3c47d1c126bef2728ef1a749618e2"
 
   url "https://github.com/theca-cloud/computer/releases/download/#{version}/theca-#{version}-macos-#{arch}.dmg"
   name "Theca"
